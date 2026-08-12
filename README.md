@@ -156,6 +156,8 @@ Add screenshots here:
 
 ### Desktop
 
+![Login Desktop](./public/screenshots/login-desktop.png)
+
 ![Dashboard](./public/screenshots/dashboard-desktop.png)
 
 ![Doctors](./public/screenshots/doctors-desktop.png)
